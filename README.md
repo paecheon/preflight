@@ -1,5 +1,7 @@
 # Preflight
 
+Live on Gno.land mainnet: https://gno.land/r/g1ccpd4x46qhs5jtg66h5r5uwrpnrs9790j6maxy/preflight
+
 Check a Gno package before a permanent mainnet deploy, then record what you checked on chain.
 
 **A pass is not a security audit.** Checks are heuristics, and on-chain reports are self-reported.
